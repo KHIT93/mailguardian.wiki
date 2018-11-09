@@ -1,0 +1,7 @@
+- Internet Explorer 11
+- Microsoft Edge 12 or newer
+- Mozilla Firefox 21 or newer
+- Google Chrome 23 or newer
+- Apple Safari 6 or newer for macOS/OSX
+- Android 4.4 or newer
+- Safari on iOS 6.1 or newer
