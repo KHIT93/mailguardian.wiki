@@ -24,7 +24,7 @@ For usage on `CentOS`, you might have to install the `EPEL` repository to get th
 Next we start by installing the things we can get from the official `Debian` repositories:
 
 ```
-apt install sudo wget postfix-pgsql python3 python3-setuptools nginx ca-certificates openssl libpng-dev
+apt install sudo wget postfix-pgsql python3 python3-setuptools nginx ca-certificates openssl libpng-dev g++
 ```
 
 Next we install some `Python` tools that we need as well:
