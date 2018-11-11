@@ -342,6 +342,12 @@ bayes_path /etc/MailScanner/bayes/bayes
 bayes_file_mode 0660
 ```
 
+Also in `/etc/MailScanner/spamassassin.conf`, add this line to enabled database managed rules:
+
+```
+include /home/mailguardian/mailguardian/configuration/SpamAssassin/rules.spamassassin.conf
+```
+
 Then run these commands:
 
 ```
